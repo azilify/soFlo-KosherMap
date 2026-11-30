@@ -6173,8 +6173,10 @@
       "Bakery"
     ],
     "commercial": [],
-    "stringency": [],
-    "category": "Parve, Bakery",
+    "stringency": [
+      "Pas Yisroel"
+    ],
+    "category": "Parve, Bakery, Pas Yisroel",
     "lat": 26.3586885,
     "lon": -80.0830984
   },
@@ -6187,13 +6189,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": 26.5272807,
     "lon": -80.100683
   },
@@ -6206,13 +6210,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": 26.563929,
     "lon": -80.0902409
   },
@@ -6225,13 +6231,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": 26.0462978,
     "lon": -80.2264167
   },
@@ -6244,13 +6252,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": 26.4578736,
     "lon": -80.1214374
   },
@@ -6263,13 +6273,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": null,
     "lon": null
   },
@@ -6341,13 +6353,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": 25.9441485,
     "lon": -80.1470097
   },
@@ -6377,13 +6391,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": 26.0477763,
     "lon": -80.148556
   },
@@ -6396,13 +6412,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": null,
     "lon": null
   },
@@ -6510,13 +6528,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": 26.5143732,
     "lon": -80.0769563
   },
@@ -6529,13 +6549,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": 26.4392639,
     "lon": -80.1192038
   },
@@ -6556,8 +6578,10 @@
       "Bakery"
     ],
     "commercial": [],
-    "stringency": [],
-    "category": "Dairy, Parve, Bakery",
+    "stringency": [
+      "Pas Yisroel"
+    ],
+    "category": "Dairy, Parve, Bakery, Pas Yisroel",
     "lat": 25.9578286,
     "lon": -80.1423496
   },
@@ -6570,13 +6594,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": null,
     "lon": null
   },
@@ -6589,13 +6615,15 @@
     "cert_link": "",
     "website": "",
     "source": "Sunshine State Kosher",
-    "food_type": [],
+    "food_type": [
+      "Dairy"
+    ],
     "food_service": [
       "Drinks and Snacks"
     ],
     "commercial": [],
     "stringency": [],
-    "category": "Drinks and Snacks",
+    "category": "Dairy, Drinks and Snacks",
     "lat": 26.0098368,
     "lon": -80.3060595
   },
@@ -6644,6 +6672,29 @@
     "lon": -80.1494901
   },
   {
+    "name": "The Babka Shoppe",
+    "address": "Boca Raton, FL",
+    "area": "",
+    "phone": "404-992-1318",
+    "agency": "SSK",
+    "cert_link": "",
+    "website": "",
+    "source": "Sunshine State Kosher",
+    "food_type": [
+      "Parve"
+    ],
+    "food_service": [
+      "Bakery"
+    ],
+    "commercial": [],
+    "stringency": [
+      "Pas Yisroel"
+    ],
+    "category": "Parve, Bakery, Pas Yisroel",
+    "lat": 26.3586885,
+    "lon": -80.0830984
+  },
+  {
     "name": "The Bassar Board",
     "address": "Boca Raton",
     "area": "",
@@ -6677,13 +6728,13 @@
       "Parve"
     ],
     "food_service": [
-      "Bakery"
+      "Restaurant"
     ],
     "commercial": [],
     "stringency": [
       "Pas Yisroel"
     ],
-    "category": "Parve, Bakery, Pas Yisroel",
+    "category": "Parve, Restaurant, Pas Yisroel",
     "lat": null,
     "lon": null
   },
