@@ -2361,6 +2361,29 @@
     "lon": -80.1647136
   },
   {
+    "name": "Mexicano",
+    "address": "18220 Collins Ave, Sunny Isles Beach, FL 33160",
+    "area": "",
+    "phone": "786-667-6000",
+    "agency": "ORB",
+    "cert_link": "",
+    "website": "",
+    "source": "ORB",
+    "food_type": [
+      "Meat"
+    ],
+    "food_service": [
+      "Restaurant"
+    ],
+    "commercial": [],
+    "stringency": [
+      "Pas Yisroel"
+    ],
+    "category": "Meat, Restaurant, Pas Yisroel",
+    "lat": 25.9447147,
+    "lon": -80.1221022
+  },
+  {
     "name": "Pitmaster Show Miami",
     "address": "3599 NE 207th St, Aventura, FL 33180",
     "area": "",
@@ -2382,6 +2405,29 @@
     "category": "Meat, Restaurant, Pas Yisroel",
     "lat": 25.967891,
     "lon": -80.128751
+  },
+  {
+    "name": "Crispys",
+    "address": "1620 NE 205th Terrace,  Miami, Florida 33179",
+    "area": "",
+    "phone": "",
+    "agency": "ORB",
+    "cert_link": "/pdf/9576Crispy June 2027.pdf",
+    "website": "",
+    "source": "ORB",
+    "food_type": [
+      "Meat"
+    ],
+    "food_service": [
+      "Restaurant"
+    ],
+    "commercial": [],
+    "stringency": [
+      "Pas Yisroel"
+    ],
+    "category": "Meat, Restaurant, Pas Yisroel",
+    "lat": 25.9640763,
+    "lon": -80.169206
   },
   {
     "name": "Bagel Boss Boynton Beach",

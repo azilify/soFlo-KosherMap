@@ -1034,5 +1034,13 @@
   "boca raton, fl|": {
     "lat": 26.3586885,
     "lon": -80.0830984
+  },
+  "18220 collins ave, sunny isles beach, fl 33160|": {
+    "lat": 25.9447147,
+    "lon": -80.1221022
+  },
+  "1620 ne 205th terrace,  miami, florida 33179|": {
+    "lat": 25.9640763,
+    "lon": -80.169206
   }
 }
