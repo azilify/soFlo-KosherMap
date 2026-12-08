@@ -1042,5 +1042,9 @@
   "1620 ne 205th terrace,  miami, florida 33179|": {
     "lat": 25.9640763,
     "lon": -80.169206
+  },
+  "13452 biscayne blvd, north miami beach, fl 33181|": {
+    "lat": 25.9025195,
+    "lon": -80.159655
   }
 }

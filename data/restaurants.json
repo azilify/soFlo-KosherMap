@@ -985,6 +985,30 @@
     "lon": -80.2016261
   },
   {
+    "name": "Crispy Pizza",
+    "address": "13452 Biscayne Blvd, North Miami Beach, FL 33181",
+    "area": "",
+    "phone": "786-213-2627",
+    "agency": "ORB",
+    "cert_link": "",
+    "website": "",
+    "source": "ORB",
+    "food_type": [
+      "Dairy"
+    ],
+    "food_service": [
+      "Restaurant"
+    ],
+    "commercial": [],
+    "stringency": [
+      "Cholov Yisroel",
+      "Pas Yisroel"
+    ],
+    "category": "Dairy, Restaurant, Cholov Yisroel, Pas Yisroel",
+    "lat": 25.9025195,
+    "lon": -80.159655
+  },
+  {
     "name": "Pita Xpress",
     "address": "2445 Stirling Rd, Dania Beach, FL 33312",
     "area": "",
