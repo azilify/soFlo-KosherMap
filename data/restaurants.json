@@ -822,7 +822,7 @@
     "area": "",
     "phone": "954-922-7876",
     "agency": "ORB",
-    "cert_link": "/pdf/7811Sapore 2026.pdf",
+    "cert_link": "/pdf/6408Sapore 2026 (1).pdf",
     "website": "https://sapore-kosheritalian.com/",
     "source": "ORB",
     "food_type": [
@@ -834,9 +834,10 @@
     "commercial": [],
     "stringency": [
       "Cholov Yisroel",
-      "Pas Yisroel"
+      "Pas Yisroel",
+      "Yoshon"
     ],
-    "category": "Dairy, Restaurant, Cholov Yisroel, Pas Yisroel",
+    "category": "Dairy, Restaurant, Cholov Yisroel, Pas Yisroel, Yoshon",
     "lat": 26.0473042,
     "lon": -80.1599275
   },
@@ -894,7 +895,7 @@
     "area": "",
     "phone": "",
     "agency": "ORB",
-    "cert_link": "/pdf/7982Ba-li Cafe 2026.pdf",
+    "cert_link": "/pdf/7350Ba-li Cafe 2026.pdf",
     "website": "https://www.instagram.com/balicafe_miami?igsh=MTVhMGh5bGV5enAwOA==",
     "source": "ORB",
     "food_type": [
@@ -906,9 +907,10 @@
     "commercial": [],
     "stringency": [
       "Cholov Yisroel",
-      "Pas Yisroel"
+      "Pas Yisroel",
+      "Yoshon"
     ],
-    "category": "Dairy, Restaurant, Cholov Yisroel, Pas Yisroel",
+    "category": "Dairy, Restaurant, Cholov Yisroel, Pas Yisroel, Yoshon",
     "lat": 26.0469774,
     "lon": -80.2060331
   },
