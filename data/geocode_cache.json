@@ -1050,5 +1050,9 @@
   "9517 harding ave, surfside, fl 33154|": {
     "lat": 25.885689,
     "lon": -80.1233678
+  },
+  "2746 griffin rd, dania beach, fl 33312|": {
+    "lat": 26.0623295,
+    "lon": -80.1767759
   }
 }

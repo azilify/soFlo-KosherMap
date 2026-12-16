@@ -383,6 +383,31 @@
     "lon": -80.123504
   },
   {
+    "name": "Revivo Cafe",
+    "address": "2746 Griffin Rd, Dania Beach, FL 33312",
+    "area": "",
+    "phone": "954-589-5631",
+    "agency": "ORB",
+    "cert_link": "/pdf/8374Revivo Cafe 2026.pdf",
+    "website": "https://revivo-cafe.com/",
+    "source": "ORB",
+    "food_type": [
+      "Dairy",
+      "Parve"
+    ],
+    "food_service": [
+      "Restaurant"
+    ],
+    "commercial": [],
+    "stringency": [
+      "Cholov Yisroel",
+      "Yoshon"
+    ],
+    "category": "Dairy, Parve, Restaurant, Cholov Yisroel, Yoshon",
+    "lat": 26.0623295,
+    "lon": -80.1767759
+  },
+  {
     "name": "Joe's Pizza",
     "address": "3288 Stirling Rd, Hollywood, FL 33021",
     "area": "",
