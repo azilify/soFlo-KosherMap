@@ -1046,5 +1046,9 @@
   "13452 biscayne blvd, north miami beach, fl 33181|": {
     "lat": 25.9025195,
     "lon": -80.159655
+  },
+  "9517 harding ave, surfside, fl 33154|": {
+    "lat": 25.885689,
+    "lon": -80.1233678
   }
 }

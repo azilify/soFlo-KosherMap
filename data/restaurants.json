@@ -2456,6 +2456,29 @@
     "lon": -80.169206
   },
   {
+    "name": "MkNosh",
+    "address": "9517 Harding Ave, Surfside, FL 33154",
+    "area": "",
+    "phone": "",
+    "agency": "ORB",
+    "cert_link": "/pdf/2621MkNosh 2026.pdf",
+    "website": "https://www.instagram.com/eatmknosh/",
+    "source": "ORB",
+    "food_type": [
+      "Meat"
+    ],
+    "food_service": [
+      "Restaurant"
+    ],
+    "commercial": [],
+    "stringency": [
+      "Pas Yisroel"
+    ],
+    "category": "Meat, Restaurant, Pas Yisroel",
+    "lat": 25.885689,
+    "lon": -80.1233678
+  },
+  {
     "name": "Bagel Boss Boynton Beach",
     "address": "3775 W Woolbright Rd, Boynton Beach, FL 33436",
     "area": "",
