@@ -1036,6 +1036,30 @@
     "lon": -80.159655
   },
   {
+    "name": "O Sole Mia",
+    "address": "13452 Biscayne Blvd, North Miami Beach, FL 33181",
+    "area": "",
+    "phone": "786-213-2627",
+    "agency": "ORB",
+    "cert_link": "/pdf/2378O Sole Mio 2026 (1).pdf",
+    "website": "https://www.instagram.com/osolemio.pizzeria?jplx=MXRuYmJ2eGJ4ZWZ2bg%3D%3D&utm_source=qr",
+    "source": "ORB",
+    "food_type": [
+      "Dairy"
+    ],
+    "food_service": [
+      "Restaurant"
+    ],
+    "commercial": [],
+    "stringency": [
+      "Cholov Yisroel",
+      "Pas Yisroel"
+    ],
+    "category": "Dairy, Restaurant, Cholov Yisroel, Pas Yisroel",
+    "lat": 25.9025195,
+    "lon": -80.159655
+  },
+  {
     "name": "Pita Xpress",
     "address": "2445 Stirling Rd, Dania Beach, FL 33312",
     "area": "",
@@ -2709,6 +2733,29 @@
     "category": "Parve, Restaurant, Pas Yisroel",
     "lat": 26.3235515,
     "lon": -80.204083
+  },
+  {
+    "name": "Fishfly",
+    "address": "19202 West Dixie Highway, Miami, FL 33180",
+    "area": "",
+    "phone": "",
+    "agency": "ORB",
+    "cert_link": "/pdf/4468Fishfly.pdf",
+    "website": "https://www.instagram.com/fishflysushi?evlk=MjJhcnhsanRucHRt",
+    "source": "ORB",
+    "food_type": [
+      "Parve"
+    ],
+    "food_service": [
+      "Restaurant"
+    ],
+    "commercial": [],
+    "stringency": [
+      "Pas Yisroel"
+    ],
+    "category": "Parve, Restaurant, Pas Yisroel",
+    "lat": 25.9531314,
+    "lon": -80.1491085
   },
   {
     "name": "16 Handles SURFSIDE LOCATION ONLY",
