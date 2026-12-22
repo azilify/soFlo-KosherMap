@@ -2045,29 +2045,6 @@
     "lon": -80.2007846
   },
   {
-    "name": "Sandwich Bar 428",
-    "address": "2900 Griffin Rd, Fort Lauderdale, FL 33312",
-    "area": "",
-    "phone": "786-328-1982",
-    "agency": "ORB",
-    "cert_link": "/pdf/2227Shawarma Bar_certificate_December 31, 2026.pdf",
-    "website": "https://www.instagram.com/koshersandwichbar/",
-    "source": "ORB",
-    "food_type": [
-      "Meat"
-    ],
-    "food_service": [
-      "Restaurant"
-    ],
-    "commercial": [],
-    "stringency": [
-      "Pas Yisroel"
-    ],
-    "category": "Meat, Restaurant, Pas Yisroel",
-    "lat": 26.062084,
-    "lon": -80.1801862
-  },
-  {
     "name": "Kosher Chobee Boca",
     "address": "21077 Powerline Road, Boca Raton, FL 33433",
     "area": "",
