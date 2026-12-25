@@ -605,7 +605,7 @@
     "area": "",
     "phone": "",
     "agency": "ORB",
-    "cert_link": "/pdf/6718A La Carte_Certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/7097a-la-carte-loc-1364-27.pdf",
     "website": "https://alacartemia.com/",
     "source": "ORB",
     "food_type": [
@@ -920,7 +920,7 @@
     "area": "",
     "phone": "",
     "agency": "ORB",
-    "cert_link": "/pdf/7350Ba-li Cafe 2026.pdf",
+    "cert_link": "/pdf/6851Ba-Li Cafe.pdf",
     "website": "https://www.instagram.com/balicafe_miami?igsh=MTVhMGh5bGV5enAwOA==",
     "source": "ORB",
     "food_type": [
@@ -1889,7 +1889,7 @@
     "area": "",
     "phone": "561-896-4951",
     "agency": "ORB",
-    "cert_link": "/pdf/3662Avi\u2019s Grill, Inc._certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/5459avi\u2019s-grill,-inc-loc-1543-27.pdf",
     "website": "https://avisgrill.com/",
     "source": "ORB",
     "food_type": [
@@ -2368,11 +2368,11 @@
   },
   {
     "name": "Bacar",
-    "address": "2726 Griffin Rd, Ste 3-6, Dania Beach, FL 33312",
+    "address": "2726 Griffin Rd, Ste 3-6, Fort Lauderdale, FL 33312",
     "area": "",
     "phone": "954-380-7892",
     "agency": "ORB",
-    "cert_link": "/pdf/4996Bacar 2026.pdf",
+    "cert_link": "/pdf/4974Bacar 2027.pdf",
     "website": "http://Bacar954.com",
     "source": "ORB",
     "food_type": [
@@ -2386,8 +2386,8 @@
       "Pas Yisroel"
     ],
     "category": "Meat, Restaurant, Pas Yisroel",
-    "lat": 26.0623302,
-    "lon": -80.1767351
+    "lat": 26.0623463,
+    "lon": -80.1746755
   },
   {
     "name": "The Hide",
