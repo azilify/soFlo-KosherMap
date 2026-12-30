@@ -822,7 +822,7 @@
     "area": "",
     "phone": "754-999-8999",
     "agency": "ORB",
-    "cert_link": "/pdf/7029Bakey Hallandale 2026.pdf",
+    "cert_link": "/pdf/6774bakey-hallandale-llc-loc-1175-27.pdf",
     "website": "https://bakeybabka.com/",
     "source": "ORB",
     "food_type": [
@@ -1060,6 +1060,27 @@
     "lon": -80.159655
   },
   {
+    "name": "Tea Plus",
+    "address": "21073 Powerline Road, #33, Boca Raton, FL 33433",
+    "area": "",
+    "phone": "561-931-3555",
+    "agency": "ORB",
+    "cert_link": "/pdf/2376Tea Plus 2027.pdf",
+    "website": "http://\twww.kosherteaplus.com",
+    "source": "ORB",
+    "food_type": [
+      "Dairy"
+    ],
+    "food_service": [
+      "Restaurant"
+    ],
+    "commercial": [],
+    "stringency": [],
+    "category": "Dairy, Restaurant",
+    "lat": 26.3620139,
+    "lon": -80.1532442
+  },
+  {
     "name": "Pita Xpress",
     "address": "2445 Stirling Rd, Dania Beach, FL 33312",
     "area": "",
@@ -1222,7 +1243,7 @@
     "area": "",
     "phone": "954-281-8779",
     "agency": "ORB",
-    "cert_link": "/pdf/5515Sunrise Pita & Grill (Davie) 2026.pdf",
+    "cert_link": "/pdf/8434sunrise-pita-&-grill-(davie)-loc-1663-27.pdf",
     "website": "http://www.sunrisepita.com",
     "source": "ORB",
     "food_type": [
@@ -1335,7 +1356,7 @@
     "area": "",
     "phone": "954-367-6608",
     "agency": "ORB",
-    "cert_link": "/pdf/1838JZ Steakhouse_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/3242jz-steakhouse-loc-1434-27.pdf",
     "website": "http://jzsteakhouse.com",
     "source": "ORB",
     "food_type": [
@@ -2004,7 +2025,7 @@
     "area": "",
     "phone": "305-677-7000",
     "agency": "ORB",
-    "cert_link": "/pdf/4970JZ Steakhouse Aventura_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/7921jz-steakhouse-aventura-loc-1136-27.pdf",
     "website": "https://jzaventura.com",
     "source": "ORB",
     "food_type": [
@@ -2165,7 +2186,7 @@
     "area": "",
     "phone": "561-441-2260",
     "agency": "ORB",
-    "cert_link": "/pdf/1830Bamburgers_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/5761bamburgers-loc-1520-27.pdf",
     "website": "http://www.bam-burgers.com",
     "source": "ORB",
     "food_type": [
@@ -2188,7 +2209,7 @@
     "area": "",
     "phone": "728-240-0320",
     "agency": "ORB",
-    "cert_link": "/pdf/2823K Roasters 2026.pdf",
+    "cert_link": "/pdf/6372k-roasters-loc-1139-27.pdf",
     "website": "https://www.instagram.com/kroasters2.0?igsh=MTRucWFva2N2ZGpycw%3D%3D",
     "source": "ORB",
     "food_type": [
@@ -2304,7 +2325,7 @@
     "phone": "561-769-4044",
     "agency": "ORB",
     "cert_link": "/pdf/4369Koji & Coal 2026.pdf",
-    "website": "http://kojiandcoal.com",
+    "website": "https://kojiandcoal.com/",
     "source": "ORB",
     "food_type": [
       "Meat"
