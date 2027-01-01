@@ -29,7 +29,7 @@
     "area": "",
     "phone": "954-505-3190",
     "agency": "ORB",
-    "cert_link": "/pdf/3364Mizrachi's Pizza Hollywood 2026.pdf",
+    "cert_link": "/pdf/6979mizrachi's-pizza-kitchen-loc-1219-27.pdf",
     "website": "http://www.mizrachispizzakitchen.com/",
     "source": "ORB",
     "food_type": [
@@ -75,7 +75,7 @@
     "area": "",
     "phone": "954-986-7570",
     "agency": "ORB",
-    "cert_link": "/pdf/1069Hollywood Deli, Inc._Certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/8473hollywood-deli,-inc-loc-1150-27.pdf",
     "website": "https://www.clover.com/online-ordering/hollywood-deli-inc-hollywood",
     "source": "ORB",
     "food_type": [
@@ -121,7 +121,7 @@
     "area": "",
     "phone": "954-274-3317",
     "agency": "ORB",
-    "cert_link": "/pdf/8638Cheese Xpress_Certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/7910cheese-xpress-loc-1487-27.pdf",
     "website": "https://www.cheesxpress.com/",
     "source": "ORB",
     "food_type": [
@@ -170,7 +170,7 @@
     "area": "",
     "phone": "954-584-5171",
     "agency": "ORB",
-    "cert_link": "/pdf/5374Cafe Noir 2026.pdf",
+    "cert_link": "/pdf/9713cafe-noir-loc-1484-27.pdf",
     "website": "https://cafenoirhollywood.com/",
     "source": "ORB",
     "food_type": [
@@ -194,7 +194,7 @@
     "area": "",
     "phone": "561-367-3412",
     "agency": "ORB",
-    "cert_link": "/pdf/2588Carmelas_Certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/4492carmelas-loc-1467-27.pdf",
     "website": "https://www.carmelasboca.com/",
     "source": "ORB",
     "food_type": [
@@ -243,7 +243,7 @@
     "area": "",
     "phone": "561-408-7283",
     "agency": "ORB",
-    "cert_link": "/pdf/7639Rave Pizza & Sushi_Certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/2824rave-pizza-&-sushi-loc-1619-27.pdf",
     "website": "http://raveboca.com",
     "source": "ORB",
     "food_type": [
@@ -267,7 +267,7 @@
     "area": "",
     "phone": "561-757-3900",
     "agency": "ORB",
-    "cert_link": "/pdf/3425Lenny's Pizza December 2026.pdf",
+    "cert_link": "/pdf/4824lenny's-pizza-(boca)-loc-1429-27.pdf",
     "website": "https://lennypizza.com/?utm_source=google",
     "source": "ORB",
     "food_type": [
@@ -364,7 +364,7 @@
     "area": "",
     "phone": "954-609-8740",
     "agency": "ORB",
-    "cert_link": "/pdf/6222Gifted Crust 2026.pdf",
+    "cert_link": "/pdf/2890gifted-crust-pizza-loc-1338-27.pdf",
     "website": "https://www.giftedcrust.com/",
     "source": "ORB",
     "food_type": [
@@ -384,11 +384,11 @@
   },
   {
     "name": "Revivo Cafe",
-    "address": "2746 Griffin Rd, Dania Beach, FL 33312",
+    "address": "2746 Griffin Rd, Fort Lauderdale, FL 33312",
     "area": "",
     "phone": "954-589-5631",
     "agency": "ORB",
-    "cert_link": "/pdf/8374Revivo Cafe 2026.pdf",
+    "cert_link": "/pdf/8861revivo-cafe-loc-1311-27.pdf",
     "website": "https://revivo-cafe.com/",
     "source": "ORB",
     "food_type": [
@@ -401,9 +401,10 @@
     "commercial": [],
     "stringency": [
       "Cholov Yisroel",
+      "Pas Yisroel",
       "Yoshon"
     ],
-    "category": "Dairy, Parve, Restaurant, Cholov Yisroel, Yoshon",
+    "category": "Dairy, Parve, Restaurant, Cholov Yisroel, Pas Yisroel, Yoshon",
     "lat": 26.0623295,
     "lon": -80.1767759
   },
@@ -485,7 +486,7 @@
     "area": "",
     "phone": "954-417-3249",
     "agency": "ORB",
-    "cert_link": "/pdf/5791Barrel Wine and Cheese_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/3628barrel-wine-and-cheese-loc-1290-27.pdf",
     "website": "https://thebarrelwinebar.com/",
     "source": "ORB",
     "food_type": [
@@ -702,7 +703,7 @@
     "area": "",
     "phone": "305-538-0300",
     "agency": "ORB",
-    "cert_link": "/pdf/5063Miri's Cafe_Certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/6785miri's-cafe-loc-1594-27.pdf",
     "website": "https://miriscafe.com/",
     "source": "ORB",
     "food_type": [
@@ -750,7 +751,7 @@
     "area": "",
     "phone": "954-806-7109",
     "agency": "ORB",
-    "cert_link": "/pdf/2032Moran Patisserie Aventura_Certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/2282moran-patisserie-aventura-loc-1143-27.pdf",
     "website": "https://www.instagram.com/moranpatisserie/?hl=en",
     "source": "ORB",
     "food_type": [
@@ -774,7 +775,7 @@
     "area": "",
     "phone": "954-794-9990",
     "agency": "ORB",
-    "cert_link": "/pdf/4291Puro Dec  2026.pdf",
+    "cert_link": "/pdf/2886puro-loc-1522-27.pdf",
     "website": "https://www.purokosher.com/",
     "source": "ORB",
     "food_type": [
@@ -896,8 +897,8 @@
     "area": "",
     "phone": "",
     "agency": "ORB",
-    "cert_link": "/pdf/7035Achla Pizza 2026.pdf",
-    "website": "",
+    "cert_link": "/pdf/4704achla-pizza-loc-1509-27.pdf",
+    "website": "https://www.instagram.com/achlapizza/",
     "source": "ORB",
     "food_type": [
       "Dairy"
@@ -1086,7 +1087,7 @@
     "area": "",
     "phone": "954-251-1799",
     "agency": "ORB",
-    "cert_link": "/pdf/4386Pita Xpress_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/7215pita-xpress-loc-1415-27.pdf",
     "website": "https://www.pitaxpressfl.com/",
     "source": "ORB",
     "food_type": [
@@ -1425,7 +1426,7 @@
     "area": "",
     "phone": "954-953-2717",
     "agency": "ORB",
-    "cert_link": "/pdf/2170Plantation Pita & Grill_Certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/6072Plantation Pita & Grill 2027.pdf",
     "website": "https://plantationpita.msorders.com/",
     "source": "ORB",
     "food_type": [
@@ -1471,7 +1472,7 @@
     "area": "",
     "phone": "754-217-3182",
     "agency": "ORB",
-    "cert_link": "/pdf/1462PALA Mediterranean Kitchen 2026.pdf",
+    "cert_link": "/pdf/5368Pala Mediterranean Kitchen 2027.pdf",
     "website": "https://www.palamediterraneankitchen.com/",
     "source": "ORB",
     "food_type": [
@@ -1517,7 +1518,7 @@
     "area": "",
     "phone": "954-738-3162",
     "agency": "ORB",
-    "cert_link": "/pdf/8174Dabush_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/2095dabush-loc-1654-27.pdf",
     "website": "https://dabushshawarma.com/",
     "source": "ORB",
     "food_type": [
@@ -1633,7 +1634,7 @@
     "area": "",
     "phone": "561-961-0559",
     "agency": "ORB",
-    "cert_link": "/pdf/9283Bambu Pan Asian Kitchen (Boca)_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/2439bambu-pan-asian-kitchen-(boca)-loc-1629-27.pdf",
     "website": "https://bambukosher.com/boca/",
     "source": "ORB",
     "food_type": [
@@ -1679,7 +1680,7 @@
     "area": "",
     "phone": "954-241-2011",
     "agency": "ORB",
-    "cert_link": "/pdf/9428Pita Plus_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/2073pita-plus-loc-1545-27.pdf",
     "website": "https://pitaplus.com/",
     "source": "ORB",
     "food_type": [
@@ -1795,7 +1796,7 @@
     "area": "",
     "phone": "561-808-8803",
     "agency": "ORB",
-    "cert_link": "/pdf/2428Pita Lee_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/1548pita-lee-loc-1608-27.pdf",
     "website": "https://pitalee.com/",
     "source": "ORB",
     "food_type": [
@@ -1864,7 +1865,7 @@
     "area": "",
     "phone": "561-559-0901",
     "agency": "ORB",
-    "cert_link": "/pdf/9040Malka West Palm Beach_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/8957malka-west-palm-beach-loc-1582-27.pdf",
     "website": "https://www.malka-usa.com/",
     "source": "ORB",
     "food_type": [
@@ -1979,7 +1980,7 @@
     "area": "",
     "phone": "305-974-5149",
     "agency": "ORB",
-    "cert_link": "/pdf/5416Ben Yehuda Grill_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/3559ben-yehuda-grill-loc-1593-27.pdf",
     "website": "https://www.instagram.com/ben_yehuda_grill?igsh=bmR0NDZ5a2Q2YWZk",
     "source": "ORB",
     "food_type": [
@@ -2140,8 +2141,8 @@
     "area": "",
     "phone": "323-428-8244",
     "agency": "ORB",
-    "cert_link": "/pdf/5852Otoro December 2026.pdf",
-    "website": "",
+    "cert_link": "/pdf/3075Otoro 2027.pdf",
+    "website": "https://www.otoromiami.com/",
     "source": "ORB",
     "food_type": [
       "Meat"
@@ -2163,7 +2164,7 @@
     "area": "",
     "phone": "",
     "agency": "ORB",
-    "cert_link": "/pdf/8617Holy Schnitzel_certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/2617holy-schnitzel-loc-1149-27.pdf",
     "website": "https://holyschnitzel.com/",
     "source": "ORB",
     "food_type": [
@@ -2232,7 +2233,7 @@
     "area": "",
     "phone": "754-216-2158",
     "agency": "ORB",
-    "cert_link": "/pdf/5737Ruben 2026.pdf",
+    "cert_link": "/pdf/2758ruben-loc-1538-27.pdf",
     "website": "https://www.rubenusa.com/",
     "source": "ORB",
     "food_type": [
@@ -2278,8 +2279,8 @@
     "area": "",
     "phone": "561-576-4177",
     "agency": "ORB",
-    "cert_link": "/pdf/7624Nagila Moroccan Cuisine 2026.pdf",
-    "website": "",
+    "cert_link": "/pdf/5222Nagila 2027.pdf",
+    "website": "https://www.instagram.com/nagilakosher/",
     "source": "ORB",
     "food_type": [
       "Meat"
@@ -2301,7 +2302,7 @@
     "area": "",
     "phone": "954-239-8022",
     "agency": "ORB",
-    "cert_link": "/pdf/7592Meat Master Burger 2026.pdf",
+    "cert_link": "/pdf/6721MEAT MASTER BURGER 2027.pdf",
     "website": "https://www.instagram.com/meatmasterburger/",
     "source": "ORB",
     "food_type": [
@@ -2324,7 +2325,7 @@
     "area": "",
     "phone": "561-769-4044",
     "agency": "ORB",
-    "cert_link": "/pdf/4369Koji & Coal 2026.pdf",
+    "cert_link": "/pdf/6037koji-&-coal-loc-2685-27.pdf",
     "website": "https://kojiandcoal.com/",
     "source": "ORB",
     "food_type": [
@@ -2347,7 +2348,7 @@
     "area": "",
     "phone": "305-540-5539",
     "agency": "ORB",
-    "cert_link": "/pdf/6822Ruven's Roll 2026.pdf",
+    "cert_link": "/pdf/8241RUVEN\u2019S ROLL 2027.pdf",
     "website": "https://www.instagram.com/ruvens_miami?stkn=bHFud25uYXAwcndw",
     "source": "ORB",
     "food_type": [
@@ -2370,7 +2371,7 @@
     "area": "",
     "phone": "954-999-9676",
     "agency": "ORB",
-    "cert_link": "/pdf/9756GalGal Shawarma with Friends December 2026.pdf",
+    "cert_link": "/pdf/9545GalGal Shawarma with Friends 2027.pdf",
     "website": "https://galgalfl.com/",
     "source": "ORB",
     "food_type": [
@@ -2416,7 +2417,7 @@
     "area": "",
     "phone": "669-305-2520",
     "agency": "ORB",
-    "cert_link": "/pdf/4890The Hide 2026.pdf",
+    "cert_link": "/pdf/5303The Hide 2027.pdf",
     "website": "http://Thehidefoodclub.com",
     "source": "ORB",
     "food_type": [
@@ -2462,7 +2463,7 @@
     "area": "",
     "phone": "888-319-7230",
     "agency": "ORB",
-    "cert_link": "/pdf/6137Pitmaster 2026.pdf",
+    "cert_link": "/pdf/9171Pitmaster Show Miami 2027.pdf",
     "website": "http://go.pitmaster.show/miami",
     "source": "ORB",
     "food_type": [
@@ -2503,12 +2504,35 @@
     "lon": -80.169206
   },
   {
+    "name": "CHICK CHAK MIAMI",
+    "address": "9545 Harding Ave, Surfside, FL 33154",
+    "area": "",
+    "phone": "305-200-3959",
+    "agency": "ORB",
+    "cert_link": "/pdf/2301CHICK CHAK MIAMI 2027.pdf",
+    "website": "https://chickchakmiami.com/",
+    "source": "ORB",
+    "food_type": [
+      "Meat"
+    ],
+    "food_service": [
+      "Restaurant"
+    ],
+    "commercial": [],
+    "stringency": [
+      "Pas Yisroel"
+    ],
+    "category": "Meat, Restaurant, Pas Yisroel",
+    "lat": 25.886091,
+    "lon": -80.1233285
+  },
+  {
     "name": "MkNosh",
     "address": "9517 Harding Ave, Surfside, FL 33154",
     "area": "",
     "phone": "",
     "agency": "ORB",
-    "cert_link": "/pdf/2621MkNosh 2026.pdf",
+    "cert_link": "/pdf/3656MkNosh 2027.pdf",
     "website": "https://www.instagram.com/eatmknosh/",
     "source": "ORB",
     "food_type": [
@@ -2648,7 +2672,7 @@
     "area": "",
     "phone": "305-692-0300",
     "agency": "ORB",
-    "cert_link": "/pdf/5483Sushi House_Certificate_December 31, 2026.pdf",
+    "cert_link": "/pdf/4659Sushi House 2027.pdf",
     "website": "http://SushiHouseFlorida.com",
     "source": "ORB",
     "food_type": [
